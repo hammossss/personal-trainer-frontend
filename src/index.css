@@ -1,0 +1,11 @@
+/* Tailwind base, components och utilities */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Egna globala stilar */
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background-color: #f3f4f6;
+  margin: 0;
+}
