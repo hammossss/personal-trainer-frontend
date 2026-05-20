@@ -23,14 +23,14 @@ function WorkoutCard({ workout, onDelete }: WorkoutCardProps) {
         <span className="font-semibold">Beskrivning:</span> {workout.description}
       </p>
 
-      {/* Langd */}
+      {/* Längd */}
       <p className="text-gray-600">
-        <span className="font-semibold">Langd:</span> {workout.durationMinutes} min
+        <span className="font-semibold">Längd:</span> {workout.durationMinutes} min
       </p>
 
-      {/* Tranare-id */}
+      {/* Tränare-id */}
       <p className="text-gray-600">
-        <span className="font-semibold">Tranare-Id:</span> {workout.trainerId}
+        <span className="font-semibold">Tränare-Id:</span> {workout.trainerId}
       </p>
 
       {/* Klient-id */}

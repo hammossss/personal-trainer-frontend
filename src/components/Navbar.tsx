@@ -19,7 +19,7 @@ function Navbar() {
             Hem
           </Link>
           <Link to="/trainers" className="hover:text-blue-200">
-            Tranare
+            Tränare
           </Link>
           <Link to="/clients" className="hover:text-blue-200">
             Klienter

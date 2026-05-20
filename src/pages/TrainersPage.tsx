@@ -33,13 +33,13 @@ function TrainersPage() {
     } catch (err) {
       // Vid fel - visa meddelande
       console.error(err);
-      setError("Kunde inte hamta tranare. Ar backend igang?");
+      setError("Kunde inte hämta tränare. Är backend igång?");
     } finally {
       setLoading(false);
     }
   };
 
-  // Körs en gang när sidan laddas
+  // Körs en gång när sidan laddas
   useEffect(() => {
     loadTrainers();
   }, []);
@@ -64,7 +64,7 @@ function TrainersPage() {
       await loadTrainers();
     } catch (err) {
       console.error(err);
-      setError("Kunde inte spara tranaren.");
+      setError("Kunde inte spara tränaren.");
     }
   };
 
@@ -75,14 +75,14 @@ function TrainersPage() {
       await loadTrainers();
     } catch (err) {
       console.error(err);
-      setError("Kunde inte ta bort tranaren.");
+      setError("Kunde inte ta bort tränaren.");
     }
   };
 
   return (
     <div>
       {/* Rubrik */}
-      <h1 className="text-3xl font-bold text-gray-800 mb-6">Tranare</h1>
+      <h1 className="text-3xl font-bold text-gray-800 mb-6">Tränare</h1>
 
       {/* Felmeddelande om något gick fel */}
       {error && (
@@ -94,7 +94,7 @@ function TrainersPage() {
         onSubmit={handleSubmit}
         className="bg-white p-6 rounded-lg shadow mb-6 space-y-3"
       >
-        <h2 className="text-xl font-semibold">Lagg till ny tranare</h2>
+        <h2 className="text-xl font-semibold">Lägg till ny tränare</h2>
 
         {/* Namn-fält */}
         <input
@@ -119,7 +119,7 @@ function TrainersPage() {
         {/* Ars erfarenhet */}
         <input
           type="number"
-          placeholder="Ars erfarenhet"
+          placeholder="Års erfarenhet"
           value={years}
           onChange={(e) => setYears(Number(e.target.value))}
           min={0}
@@ -131,7 +131,7 @@ function TrainersPage() {
           type="submit"
           className="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded"
         >
-          Spara tranare
+          Spara tränare
         </button>
       </form>
 
@@ -139,7 +139,7 @@ function TrainersPage() {
       {loading ? (
         <p>Laddar...</p>
       ) : trainers.length === 0 ? (
-        <p>Inga tranare an. Lagg till en ovan.</p>
+        <p>Inga tränare än. Lägg till en ovan.</p>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {trainers.map((trainer) => (

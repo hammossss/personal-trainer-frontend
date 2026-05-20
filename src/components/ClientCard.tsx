@@ -15,19 +15,19 @@ function ClientCard({ client, onDelete }: ClientCardProps) {
       {/* Klientens namn */}
       <h3 className="text-xl font-bold text-gray-800">{client.name}</h3>
 
-      {/* Alder */}
+      {/* Ålder */}
       <p className="text-gray-600 mt-2">
-        <span className="font-semibold">Alder:</span> {client.age} ar
+        <span className="font-semibold">Ålder:</span> {client.age} år
       </p>
 
-      {/* Mal */}
+      {/* Mål */}
       <p className="text-gray-600">
-        <span className="font-semibold">Mal:</span> {client.goal}
+        <span className="font-semibold">Mål:</span> {client.goal}
       </p>
 
       {/* Vilken tränare */}
       <p className="text-gray-600">
-        <span className="font-semibold">Tranare-Id:</span> {client.trainerId}
+        <span className="font-semibold">Tränare-Id:</span> {client.trainerId}
       </p>
 
       {/* Delete-knapp */}

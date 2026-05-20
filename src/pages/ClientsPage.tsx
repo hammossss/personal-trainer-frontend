@@ -32,7 +32,7 @@ function ClientsPage() {
       setError(null);
     } catch (err) {
       console.error(err);
-      setError("Kunde inte hamta klienter. Ar backend igang?");
+      setError("Kunde inte hämta klienter. Är backend igång?");
     } finally {
       setLoading(false);
     }
@@ -91,7 +91,7 @@ function ClientsPage() {
         onSubmit={handleSubmit}
         className="bg-white p-6 rounded-lg shadow mb-6 space-y-3"
       >
-        <h2 className="text-xl font-semibold">Lagg till ny klient</h2>
+        <h2 className="text-xl font-semibold">Lägg till ny klient</h2>
 
         <input
           type="text"
@@ -104,7 +104,7 @@ function ClientsPage() {
 
         <input
           type="number"
-          placeholder="Alder"
+          placeholder="Ålder"
           value={age}
           onChange={(e) => setAge(Number(e.target.value))}
           min={0}
@@ -113,7 +113,7 @@ function ClientsPage() {
 
         <input
           type="text"
-          placeholder="Mal"
+          placeholder="Mål"
           value={goal}
           onChange={(e) => setGoal(e.target.value)}
           required
@@ -122,7 +122,7 @@ function ClientsPage() {
 
         <input
           type="number"
-          placeholder="Tranare-Id"
+          placeholder="Tränare-Id"
           value={trainerId}
           onChange={(e) => setTrainerId(Number(e.target.value))}
           min={1}
@@ -141,7 +141,7 @@ function ClientsPage() {
       {loading ? (
         <p>Laddar...</p>
       ) : clients.length === 0 ? (
-        <p>Inga klienter an. Lagg till en ovan.</p>
+        <p>Inga klienter än. Lägg till en ovan.</p>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {clients.map((client) => (

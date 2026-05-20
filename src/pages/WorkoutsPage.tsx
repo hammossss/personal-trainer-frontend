@@ -33,7 +33,7 @@ function WorkoutsPage() {
       setError(null);
     } catch (err) {
       console.error(err);
-      setError("Kunde inte hamta pass. Ar backend igang?");
+      setError("Kunde inte hämta pass. Är backend igång?");
     } finally {
       setLoading(false);
     }
@@ -94,7 +94,7 @@ function WorkoutsPage() {
         onSubmit={handleSubmit}
         className="bg-white p-6 rounded-lg shadow mb-6 space-y-3"
       >
-        <h2 className="text-xl font-semibold">Lagg till nytt pass</h2>
+        <h2 className="text-xl font-semibold">Lägg till nytt pass</h2>
 
         <input
           type="datetime-local"
@@ -115,7 +115,7 @@ function WorkoutsPage() {
 
         <input
           type="number"
-          placeholder="Langd i minuter"
+          placeholder="Längd i minuter"
           value={duration}
           onChange={(e) => setDuration(Number(e.target.value))}
           min={1}
@@ -124,7 +124,7 @@ function WorkoutsPage() {
 
         <input
           type="number"
-          placeholder="Tranare-Id"
+          placeholder="Tränare-Id"
           value={trainerId}
           onChange={(e) => setTrainerId(Number(e.target.value))}
           min={1}
@@ -153,7 +153,7 @@ function WorkoutsPage() {
       {loading ? (
         <p>Laddar...</p>
       ) : workouts.length === 0 ? (
-        <p>Inga pass an. Lagg till ett ovan.</p>
+        <p>Inga pass än. Lägg till ett ovan.</p>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {workouts.map((workout) => (

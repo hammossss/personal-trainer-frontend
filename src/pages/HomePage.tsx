@@ -8,12 +8,12 @@ function HomePage() {
     <div className="text-center py-12">
       {/* Stor rubrik */}
       <h1 className="text-4xl font-bold text-gray-800 mb-4">
-        Valkommen till PT Studio
+        Välkommen till PT Studio
       </h1>
 
       {/* Beskrivande text */}
       <p className="text-lg text-gray-600 mb-8">
-        Hantera tranare, klienter och tranings-pass pa ett enkelt satt.
+        Hantera tränare, klienter och tränings-pass på ett enkelt sätt.
       </p>
 
       {/* Knapprad till de olika sidorna */}
@@ -22,7 +22,7 @@ function HomePage() {
           to="/trainers"
           className="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-6 rounded-lg shadow"
         >
-          Se tranare
+          Se tränare
         </Link>
         <Link
           to="/clients"

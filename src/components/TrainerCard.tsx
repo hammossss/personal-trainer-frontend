@@ -22,7 +22,7 @@ function TrainerCard({ trainer, onDelete }: TrainerCardProps) {
 
       {/* Erfarenhet */}
       <p className="text-gray-600">
-        <span className="font-semibold">Erfarenhet:</span> {trainer.yearsOfExperience} ar
+        <span className="font-semibold">Erfarenhet:</span> {trainer.yearsOfExperience} år
       </p>
 
       {/* Delete-knapp */}
